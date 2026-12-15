@@ -1,0 +1,161 @@
+# ------------------------------------------
+# Python
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ------------------------------------------
+# Virtual environments
+# ------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+
+# ------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+config/secrets.*
+
+# ------------------------------------------
+# Flickr8k dataset
+# ------------------------------------------
+data/
+dataset/
+datasets/
+
+# Preserve directory structure documentation
+!data/.gitkeep
+!dataset/.gitkeep
+!datasets/.gitkeep
+
+# Flickr8k archives
+Flickr8k_Dataset.zip
+Flickr8k_text.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ------------------------------------------
+# Image files
+# ------------------------------------------
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.webp
+
+# ------------------------------------------
+# Generated features and preprocessing
+# ------------------------------------------
+features/
+feature_cache/
+image_features/
+embeddings/
+processed/
+preprocessed/
+cache/
+.cache/
+
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# ------------------------------------------
+# Model weights and checkpoints
+# ------------------------------------------
+checkpoints/
+weights/
+models/checkpoints/
+
+*.pt
+*.pth
+*.ckpt
+*.keras
+*.h5
+*.onnx
+*.safetensors
+
+# ------------------------------------------
+# Training outputs
+# ------------------------------------------
+runs/
+logs/
+outputs/
+lightning_logs/
+tensorboard/
+wandb/
+mlruns/
+
+# ------------------------------------------
+# Jupyter Notebook
+# ------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ------------------------------------------
+# Python tooling
+# ------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ------------------------------------------
+# Build and distribution
+# ------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ------------------------------------------
+# IDEs and editors
+# ------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ------------------------------------------
+# Operating systems
+# ------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ------------------------------------------
+# Temporary files
+# ------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.log
+tmp/
+temp/
