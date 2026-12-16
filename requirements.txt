@@ -1,0 +1,12 @@
+
+# Core dependencies
+numpy
+pandas
+Pillow
+
+# Deep learning
+tensorflow==2.22.0
+
+# API
+fastapi
+uvicorn

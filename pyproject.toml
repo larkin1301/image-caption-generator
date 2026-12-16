@@ -1,0 +1,5 @@
+[project]
+name = "flickr8k-image-captioning"
+version = "1.0.0"
+description = "Image caption generation using CNN and LSTM architectures"
+requires-python = ">=3.14,<3.15"
